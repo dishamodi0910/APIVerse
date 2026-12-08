@@ -5,6 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const translationElement = document.getElementById("translation");
   const chapterSelect = document.getElementById("chapterSelect");
   const verseSelect = document.getElementById("verseSelect");
+  const apiBaseUrl = "https://vedicscriptures.github.io/bhagavad-gita/";
 
 
   // Populating chapter and verse options
@@ -28,7 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const verse = verseSelect.value;
 
     try {
-      const response = await fetch(`https://bhagavadgitaapi.in/slok/${chapter}/${verse}/`);
+      const response = await fetch(`${apiBaseUrl}${chapter}/${verse}/`);
       if (!response.ok) {
         throw new Error("Network response was not ok");
       }
@@ -51,7 +52,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     try {
-      const response = await fetch(`https://bhagavadgitaapi.in/slok/${chapter}/${verse}/`);
+      const response = await fetch(`${apiBaseUrl}${chapter}/${verse}/`);
       if (!response.ok) {
         throw new Error("Error!");
       }

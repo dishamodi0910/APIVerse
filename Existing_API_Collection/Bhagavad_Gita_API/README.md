@@ -16,7 +16,7 @@ Welcome to the Bhagavad Gita Quotes web application! This app is designed to hel
 - API (for fetching data)
 
 # API Integration
-This application uses the [Bhagavad Gita API](https://bhagavadgitaapi.in/) to fetch quotes from the Bhagavad Gita.
+This application uses the [Bhagavad Gita API](https://vedicscriptures.github.io/docs/bhagavad-gita/) to fetch quotes from the Bhagavad Gita.
 
 ## Installation
 To set up the Brewery Finder API locally, follow these steps:
